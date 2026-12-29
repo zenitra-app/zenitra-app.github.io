@@ -1,0 +1,33 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/2ypw2yzr_l7x6.js"
+3:I[79379,["$2"],"default"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:"/_next/static/chunks/2kw83fibh652_.js"
+7:I[71820,["$2","$6"],"default"]
+8:I[54830,["$2","$6"],"default"]
+9:"/_next/static/chunks/0-wss_bdu5r8v.js"
+a:I[85386,["$2","$9"],"default"]
+b:I[69014,["$2"],"default"]
+f:I[90732,["$2","$6"],"default"]
+10:I[45295,["$2","$6"],"default"]
+11:I[97367,["$2"],"OutletBoundary"]
+12:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$2"],"$14"]
+17:"MetadataBoundary"
+18:I[97367,["$2"],"$17"]
+1a:I[68027,["$2"],"default",1]
+:HL["/_next/static/chunks/1xosa51vx78bm.css","style"]
+:HL["/_next/static/media/inter-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/manrope-s.p.3mbsihvb8fg7z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/manrope_800-s.p.037pwi_4ver8j.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+d:X
+e:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[[["$","div",null,{"className":"ceu","aria-hidden":"true"}],["$","a",null,{"className":"pular","href":"#conteudo","children":"Pular para o conteúdo"}],["$","$L7",null,{"base":"/"}],["$","main",null,{"id":"conteudo","className":"licenca contato","children":[["$","header",null,{"id":"inicio","children":[["$","$L8",null,{"lugar":"da abertura"}],["$","h1",null,{"children":"Contato"}],["$","p",null,{"children":"Escreva abaixo e receba a resposta no seu e-mail."}]]}],["$","$Lf",null,{"email":""}]]}],["$","footer",null,{"className":"simples","children":[false,["$","$L10",null,{"tamanho":44,"base":"/"}],["$","nav",null,{"aria-label":"Rodapé","children":[["$","a","licenca",{"href":"/licenca/","children":"Licença de uso"}],["$","a","privacidade",{"href":"/privacidade/","children":"Privacidade"}]]}],["$","p",null,{"children":[["$","span",null,{"children":"© 2026"}]," ",["$","i",null,{"aria-hidden":"true"}]," ",["$","b",null,{"children":"Carlos Nobre"}]]}],["$","a",null,{"className":"pausa subir","href":"#inicio","aria-label":"Voltar ao topo","title":"Voltar ao topo","children":["$","svg",null,{"viewBox":"0 0 16 16","width":"16","height":"16","fill":"none","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M8 13.5v-11M3.5 7 8 2.5 12.5 7"}]}]}]]}]],[["$","script","script-0",{"src":"/_next/static/chunks/2kw83fibh652_.js","async":true,"nonce":"$undefined"}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":false,"v":null}}]]
+c:[["children",{"s":"contato","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$d"},"c":"$Qe"}]]
+0:{"P":null,"c":["","contato",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1xosa51vx78bm.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/2ypw2yzr_l7x6.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"pt-BR","className":"To6eWa_variable VkS8xa_variable","data-scroll-behavior":"smooth","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","$L3",null,{}],["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","div",null,{"className":"ceu","aria-hidden":"true"}],["$","a",null,{"className":"pular","href":"#conteudo","children":"Pular para o conteúdo"}],["$","$L7",null,{"base":"/"}],["$","main",null,{"id":"conteudo","className":"licenca perdida","children":["$","header",null,{"children":[["$","$L8",null,{"lugar":"do fundo"}],["$","$La",null,{}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$Lb",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":"$L16"}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":"$L19"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1a",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1xosa51vx78bm.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"TSS3w4ZTxgObCaVH275Xo"}
+d:C
+16:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#000000"}]]
+1b:I[27201,["$2"],"IconMark"]
+13:null
+19:[["$","title","0",{"children":"Contato | Zenitra"}],["$","meta","1",{"name":"description","content":"Relate um problema, tire uma dúvida ou peça autorização de uso do Zenitra."}],["$","meta","2",{"property":"og:title","content":"Zenitra | Sua Starlink ao vivo"}],["$","meta","3",{"property":"og:description","content":"Veja quando sua Starlink caiu, por quanto tempo e o motivo."}],["$","meta","4",{"property":"og:image","content":"https://carlosnj497-lgtm.github.io/imagens/capa.jpg"}],["$","meta","5",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","6",{"name":"twitter:title","content":"Zenitra | Sua Starlink ao vivo"}],["$","meta","7",{"name":"twitter:description","content":"Veja quando sua Starlink caiu, por quanto tempo e o motivo."}],["$","meta","8",{"name":"twitter:image","content":"https://carlosnj497-lgtm.github.io/imagens/capa.jpg"}],["$","link","9",{"rel":"icon","href":"/imagens/aba.png"}],["$","link","10",{"rel":"apple-touch-icon","href":"/imagens/icone.png"}],["$","$L1b","11",{}]]

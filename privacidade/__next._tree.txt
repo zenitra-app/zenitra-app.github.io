@@ -1,0 +1,10 @@
+:HL["/_next/static/chunks/1xosa51vx78bm.css","style"]
+:HL["/_next/static/media/inter-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/manrope-s.p.3mbsihvb8fg7z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/manrope_800-s.p.037pwi_4ver8j.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/imagens/cel-eventos.webp","image"]
+:HL["/imagens/pedir-teste.webp","image"]
+:HL["/imagens/icone.png","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"privacidade","h":96,"c":"$Q2"}]]
+0:{"b":"TSS3w4ZTxgObCaVH275Xo","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -1,0 +1,32 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/2ypw2yzr_l7x6.js"
+3:I[79379,["$2"],"default"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:"/_next/static/chunks/0-wss_bdu5r8v.js"
+7:I[71820,["$2","$6"],"default"]
+8:I[54830,["$2","$6"],"default"]
+9:I[85386,["$2","$6"],"default"]
+a:I[69014,["$2"],"default"]
+11:I[97367,["$2"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$2"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$2"],"$17"]
+19:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/1xosa51vx78bm.css","style"]
+c:X
+f:X
+f:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","div",null,{"className":"ceu","aria-hidden":"true"}],["$","a",null,{"className":"pular","href":"#conteudo","children":"Pular para o conteúdo"}],["$","$L7",null,{"base":"/"}],["$","main",null,{"id":"conteudo","className":"licenca perdida","children":["$","header",null,{"children":[["$","$L8",null,{"lugar":"do fundo"}],["$","$L9",null,{}]]}]}]],[["$","script","script-0",{"src":"/_next/static/chunks/0-wss_bdu5r8v.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$c"}}]]
+d:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@e","v":"$f","s":"$c"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1xosa51vx78bm.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2ypw2yzr_l7x6.js","async":true}]],["$","html",null,{"lang":"pt-BR","className":"To6eWa_variable VkS8xa_variable","data-scroll-behavior":"smooth","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","$L3",null,{}],["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[[["$","div",null,{"className":"ceu","aria-hidden":"true"}],["$","a",null,{"className":"pular","href":"#conteudo","children":"Pular para o conteúdo"}],["$","$L7",null,{"base":"/"}],["$","main",null,{"id":"conteudo","className":"licenca perdida","children":["$","header",null,{"children":[["$","$L8",null,{"lugar":"do fundo"}],["$","$L9",null,{}]]}]}]],[]]}],["$","$La",null,{}]]}]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#000000"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Página não encontrada | Zenitra"}],["$","meta","1",{"name":"description","content":"Acompanhe sua Starlink ao vivo e veja quando ela caiu, por quanto tempo e o motivo. Para Windows e Android."}],["$","meta","2",{"property":"og:title","content":"Zenitra | Sua Starlink ao vivo"}],["$","meta","3",{"property":"og:description","content":"Veja quando sua Starlink caiu, por quanto tempo e o motivo."}],["$","meta","4",{"property":"og:image","content":"https://carlosnj497-lgtm.github.io/imagens/capa.jpg"}],["$","meta","5",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","6",{"name":"twitter:title","content":"Zenitra | Sua Starlink ao vivo"}],["$","meta","7",{"name":"twitter:description","content":"Veja quando sua Starlink caiu, por quanto tempo e o motivo."}],["$","meta","8",{"name":"twitter:image","content":"https://carlosnj497-lgtm.github.io/imagens/capa.jpg"}],["$","link","9",{"rel":"icon","href":"/imagens/aba.png"}],["$","link","10",{"rel":"apple-touch-icon","href":"/imagens/icone.png"}],["$","$L19","11",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$c"}},"u":"$@1b","b":"TSS3w4ZTxgObCaVH275Xo"}
+13:null
+c:300
+1b:true
+c:C
+e:"$undefined"
+b:"$undefined"
+1a:"$undefined"
+14:"$undefined"
